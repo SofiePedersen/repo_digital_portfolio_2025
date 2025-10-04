@@ -1,0 +1,68 @@
+.project-page {
+    padding: 4rem 5rem;
+    color: white;
+    background: #272626;
+}
+
+.project-header h2 {
+    font-size: 2.2rem;
+    margin-bottom: 0.3rem;
+}
+
+.project-header p {
+    color: #8f6bbb;
+    margin-bottom: 2rem;
+}
+
+.project-description p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.product-link {
+    color: #8f6bbb;
+}
+
+.product-link:hover {
+    color: white;
+}
+
+.project-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 5rem;
+}
+
+.project-img-wrapper {
+    flex: 1 1 30rem;
+    max-width: 40rem;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.project-img {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.back-btn {
+    display: inline-block;
+    margin: 2rem 5rem 0 5rem; /* tilpasser afstanden fra headeren */
+    padding: 0.8rem 1.2rem;
+    background: #352d3f;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 0.6rem;
+    box-shadow: 0 0.2rem 0.5rem rgba(0,0,0,0.3);
+    transition: background 0.2s, transform 0.2s;
+}
+
+.back-btn:hover {
+    background: #8f6bbb;
+    transform: translateY(-0.2rem);
+}
